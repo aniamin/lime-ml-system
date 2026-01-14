@@ -1,0 +1,6 @@
+# Configuration for vehicle rebalancing
+
+max_vehicles_per_zone: 50
+min_battery_threshold: 0.2
+cost_per_km: 1.0
+service_level_target: 0.95

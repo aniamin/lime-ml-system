@@ -1,0 +1,4 @@
+# Configuration for batch forecasting jobs
+
+horizon_hours: 24
+output_path: s3://lime-ml/forecasts

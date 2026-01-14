@@ -1,0 +1,12 @@
+# Sample Prometheus alerting rules.
+groups:
+  - name: demand-model-alerts
+    rules:
+      - alert: HighMAE
+        expr: mae{model="lime_demand_forecast"} > 10
+        for: 1h
+        labels:
+          severity: warning
+        annotations:
+          summary: "MAE exceeds 10 for 1h"
+          description: "Demand forecasting MAE is above threshold"

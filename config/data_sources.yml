@@ -1,0 +1,6 @@
+# Configuration for data sources (paths, connection strings)
+
+trips_table: trips_raw
+telemetry_table: telemetry_raw
+weather_api: https://api.weather.com
+events_table: events_raw

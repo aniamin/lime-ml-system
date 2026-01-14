@@ -1,0 +1,9 @@
+# Configuration for model training
+
+validation_split: 0.8
+lightgbm_params:
+  num_leaves: 31
+  learning_rate: 0.05
+  n_estimators: 100
+  subsample: 0.8
+  colsample_bytree: 0.8

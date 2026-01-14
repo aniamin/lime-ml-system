@@ -1,0 +1,19 @@
+# Example dashboard specification for Grafana or a similar tool.
+# Define panels for tracking MAE, RMSE, MAPE and SMAPE over time.
+panels:
+  - title: "MAE over time"
+    type: timeseries
+    metrics:
+      - query: "mae{model='lime_demand_forecast'}"
+  - title: "RMSE over time"
+    type: timeseries
+    metrics:
+      - query: "rmse{model='lime_demand_forecast'}"
+  - title: "MAPE over time"
+    type: timeseries
+    metrics:
+      - query: "mape{model='lime_demand_forecast'}"
+  - title: "SMAPE over time"
+    type: timeseries
+    metrics:
+      - query: "smape{model='lime_demand_forecast'}"
